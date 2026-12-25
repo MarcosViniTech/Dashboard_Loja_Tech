@@ -1,1 +1,1 @@
-# Dashboard_Loja_Tech
+Dashboard interativo de uma base de vendas de loja fícticia de tecnologia desenvolvido no Claude.

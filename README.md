@@ -17,10 +17,9 @@ Utilização do Claude AI para geração do dashboard a partir de um prompt estr
 
 ## Tecnologias e Ferramentas
 
-- **Desenvolvimento:** HTML, CSS e JavaScript.
 - **Visualização de Dados:** Chart.js.
 - **Inteligência Artificial:** Claude AI.
 
 ## Links
 
-- Dashboard: []
+- Dashboard: [https://marcosvinitech.github.io/Dashboard_Loja_Tech/]
